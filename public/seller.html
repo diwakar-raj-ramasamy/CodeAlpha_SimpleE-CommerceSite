@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become a Seller | SmartCart</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/utils.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .seller-container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+            border-radius: 4px;
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .form-header h2 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .btn-back {
+            background: none;
+            border: none;
+            color: #2874f0;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            padding: 10px 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="/" class="logo">SmartCart <span>Explore <b>Plus</b></span></a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="seller-container">
+            <button onclick="window.location.href='/'" class="btn-back">← Back to Home</button>
+
+            <div class="form-header">
+                <h2>Become a Seller</h2>
+                <p>Start your business with SmartCart today!</p>
+            </div>
+
+            <form id="seller-form"
+                onsubmit="event.preventDefault(); alert('Registration successful! Check your email for next steps.'); window.location.href='/';">
+                <div class="input-group">
+                    <label>Business Name</label>
+                    <input type="text" required placeholder="Enter your business name">
+                </div>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" required placeholder="Enter your email">
+                </div>
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input type="tel" required placeholder="Enter your phone number">
+                </div>
+                <div class="input-group">
+                    <label>GSTIN</label>
+                    <input type="text" required placeholder="Enter GSTIN Number">
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg" style="margin-top: 20px;">Register Now</button>
+            </form>
+        </div>
+    </div>
+    <script src="js/loader.js"></script>
+</body>
+
+</html>

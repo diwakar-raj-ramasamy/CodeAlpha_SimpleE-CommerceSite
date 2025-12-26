@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | SmartCart</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/utils.css">
+    <style>
+        .auth-container {
+            display: flex;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            background-color: var(--bg-color);
+        }
+
+        .auth-card {
+            display: flex;
+            width: 850px;
+            height: 550px;
+            background: var(--white);
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .auth-left {
+            background-color: var(--primary-color);
+            color: var(--white);
+            width: 40%;
+            padding: 40px 33px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .auth-left h2 {
+            font-size: 28px;
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        .auth-left p {
+            font-size: 18px;
+            line-height: 150%;
+            color: #dbdbdb;
+        }
+
+        .auth-right {
+            padding: 56px 35px 16px;
+            width: 60%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .toggle-auth {
+            margin-top: auto;
+            text-align: center;
+            color: var(--primary-color);
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        .btn-back {
+            background: none;
+            border: none;
+            color: #2874f0;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            padding: 10px 0;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .btn-back:hover {
+            text-decoration: underline;
+        }
+
+        .submit-btn {
+            background: #fb641b;
+            color: #fff;
+            height: 48px;
+            width: 100%;
+            border: none;
+            border-radius: 2px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, .2);
+            margin-top: 16px;
+        }
+
+        @media (max-width: 768px) {
+            .auth-card {
+                width: 90%;
+                height: auto;
+                flex-direction: column;
+            }
+
+            .auth-left {
+                width: 100%;
+                padding: 20px;
+                height: auto;
+            }
+
+            .auth-right {
+                width: 100%;
+                padding: 20px;
+            }
+
+            .auth-left img {
+                display: none;
+                /* Hide image on mobile if it takes too much space, or reduce size */
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-left">
+                <div>
+                    <button onclick="window.history.back()" class="btn-back"
+                        style="color: white; margin-bottom: 10px;">← Back</button>
+                    <h2 id="page-title">Login</h2>
+                    <p id="page-subtitle">Get access to your Orders, Wishlist and Recommendations</p>
+                </div>
+                <img src="https://img.freepik.com/free-vector/shopping-supermarket-cart-with-grocery-pictogram_1284-11697.jpg?t=st=1710000000~exp=1710003600~hmac=xyz"
+                    alt="Login Image" style="width: 100%; border-radius: 4px; margin-top: 20px;">
+            </div>
+            <div class="auth-right">
+                <form id="auth-form">
+                    <div class="input-group" id="name-group" style="display: none;">
+                        <input type="text" id="name" placeholder="Enter Name">
+                    </div>
+                    <div class="input-group">
+                        <input type="email" id="email" placeholder="Enter Email/Mobile number" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="password" placeholder="Enter Password" required>
+                    </div>
+
+                    <button type="submit" class="submit-btn" id="submit-btn">Login</button>
+
+                    <div class="toggle-auth" id="toggle-auth">New to SmartCart? Create an account</div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="js/auth.js"></script>
+    <script src="js/loader.js"></script>
+</body>
+
+</html>

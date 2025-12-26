@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shopping Site for Mobiles, Electronics, Furniture, Grocery ...</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/utils.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="/" class="logo">SmartCart <span>Explore <b>Plus</b></span></a>
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Search for products, brands and more">
+                <button class="search-btn" id="search-btn">
+                    <svg width="20" height="20" viewBox="0 0 17 18" xmlns="http://www.w3.org/2000/svg">
+                        <g fill="#2874F1" fill-rule="evenodd">
+                            <path class="_34RNph"
+                                d="m11.618 9.897l4.225 4.212c.092.09.1.23.02.312l-1.464 1.46c-.08.08-.222.072-.314-.02L9.868 11.66M6.486 10.9c-2.42 0-4.38-1.955-4.38-4.367 0-2.413 1.96-4.37 4.38-4.37s4.38 1.957 4.38 4.37c0 2.412-1.96 4.368-4.38 4.368m0-10.834C2.904.066 0 2.96 0 6.533 0 10.105 2.904 13 6.486 13s6.487-2.895 6.487-6.467c0-3.572-2.905-6.467-6.487-6.467">
+                            </path>
+                        </g>
+                    </svg>
+                </button>
+            </div>
+            <div class="nav-links">
+                <a href="/login.html" class="login-btn" id="nav-login-btn" style="color: #2874f0;">Login</a>
+                <a href="/seller.html">Become a Seller</a>
+                <a href="#">More</a>
+                <a href="/cart.html" class="flex items-center gap-1">
+                    <span>Cart</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Offers Banner -->
+    <div class="offers-banner">
+        <div class="banner-slide">
+            <img src="https://placehold.co/1600x270/2874f0/ffffff?text=SmartCart+Big+Billion+Days" alt="Offer 1">
+        </div>
+        <div class="banner-slide">
+            <img src="https://rukminim1.flixcart.com/fk-p-flap/1600/270/image/352e6f0f8034fab5.jpg?q=20" alt="Offer 2">
+        </div>
+        <div class="banner-slide">
+            <img src="https://rukminim1.flixcart.com/fk-p-flap/1600/270/image/7fd0e4ab26429926.jpg?q=20" alt="Offer 3">
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="bg-white p-2 mt-2 shadow">
+            <h3>Best of Products</h3>
+            <div class="product-grid" id="product-grid">
+                <!-- Products -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>ABOUT</h3>
+                <a href="#">Contact Us</a>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">SmartCart Stories</a>
+                <a href="#">Press</a>
+            </div>
+            <div class="footer-column">
+                <h3>HELP</h3>
+                <a href="#">Payments</a>
+                <a href="#">Shipping</a>
+                <a href="#">Cancellation & Returns</a>
+                <a href="#">FAQ</a>
+                <a href="#">Report Infringement</a>
+            </div>
+            <div class="footer-column">
+                <h3>CONSUMER POLICY</h3>
+                <a href="#">Return Policy</a>
+                <a href="#">Terms Of Use</a>
+                <a href="#">Security</a>
+                <a href="#">Privacy</a>
+                <a href="#">Sitemap</a>
+            </div>
+            <div class="footer-column">
+                <h3>SOCIAL</h3>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="copyright">
+                <span>Payment Methods: Credit Card, Debit Card, Net Banking, UPI</span>
+                <span>© 2007-2025 SmartCart.com</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        const user = JSON.parse(localStorage.getItem('user'));
+        if (user) {
+            const btn = document.getElementById('nav-login-btn');
+            btn.textContent = user.name;
+            btn.classList.remove('login-btn');
+            btn.style.color = 'white';
+            btn.style.border = 'none';
+            btn.href = '#';
+        }
+    </script>
+    <script src="js/loader.js"></script>
+</body>
+
+</html>
